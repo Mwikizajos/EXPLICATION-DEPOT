@@ -1,0 +1,158 @@
+.billets-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.billets-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.billets-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #0f172a;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  width: 250px;
+}
+
+.message-box {
+  background: #dcfce7;
+  color: #166534;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.loading-text,
+.empty-text {
+  text-align: center;
+  color: gray;
+}
+
+.billets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(380px,1fr));
+  gap: 20px;
+}
+
+.ticket-card {
+  display: flex;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+}
+
+.ticket-left {
+  width: 35%;
+  background: #f8fafc;
+  padding: 20px;
+  border-right: 2px dashed #ddd;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.ticket-right {
+  flex: 1;
+  padding: 20px;
+}
+
+.ticket-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.valid {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.invalid {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.price-tag {
+  font-weight: bold;
+  color: #0f172a;
+}
+
+.ticket-right h3 {
+  margin-bottom: 12px;
+}
+
+.ticket-right p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  margin-bottom: 8px;
+}
+
+.invalidate-btn {
+  margin-top: 12px;
+  width: 100%;
+  padding: 10px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.invalidate-btn:hover {
+  background: #b91c1c;
+}
+
+.invalid-ticket {
+  opacity: 0.65;
+}
+
+@media (max-width: 768px) {
+  .ticket-card {
+    flex-direction: column;
+  }
+
+  .ticket-left {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px dashed #ddd;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+}

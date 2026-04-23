@@ -1,0 +1,115 @@
+.eq-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+.eq-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #27ae60;
+}
+
+/* FORM */
+.eq-form {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.eq-form input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.eq-form button {
+  background: #27ae60;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SEARCH */
+.eq-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+.eq-search input {
+  border: none;
+  outline: none;
+  width: 100%;
+}
+
+/* TABLE */
+.eq-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.eq-table th {
+  background: #27ae60;
+  color: white;
+  text-align: left;
+  padding: 10px;
+}
+
+.eq-table td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.sigle {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.eq-table button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: red;
+}
+
+/* STATES */
+.eq-loading,
+.eq-empty {
+  text-align: center;
+  padding: 20px;
+}
+
+/* PAGINATION */
+.eq-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.eq-pagination button {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 5px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.eq-pagination button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
